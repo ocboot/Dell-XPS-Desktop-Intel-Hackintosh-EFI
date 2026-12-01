@@ -1,0 +1,29 @@
+{
+  "repo": "Dell-XPS-Desktop-Intel-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Desktop",
+  "display_name": "Dell XPS Desktop Intel",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Dell XPS Desktop Intel (1 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "desktop",
+    "intel",
+    "dell",
+    "xps"
+  ],
+  "models": [
+    {
+      "rel": "台式机/Intel/Dell/XPS/XPS 8930",
+      "slug": "dell-xps-8930-efi",
+      "title_en": "Dell XPS 8930",
+      "folder": "Dell-XPS-8930",
+      "version": "1.0.8"
+    }
+  ]
+}
