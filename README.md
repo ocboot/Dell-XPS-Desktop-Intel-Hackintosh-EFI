@@ -17,7 +17,7 @@
 
 ## Supported Models
 
-- **Dell XPS 8930** — [EFI Download](https://github.com/ocboot/Dell-XPS-Desktop-Intel-Hackintosh-EFI/releases/download/latest/Dell-XPS-8930-EFI.7z) · [Details](https://ocboot.com/dell-xps-8930-efi/)
+- **Dell XPS 8930** — [EFI Download](https://github.com/ocboot/Dell-XPS-Desktop-Intel-Hackintosh-EFI/releases/download/latest/Dell-XPS-8930-EFI.7z) · [Details](https://ocboot.com/dell-xps-8930-hackintosh-efi/)
 
 ## Installation Guide
 
