@@ -4,7 +4,7 @@
   "platform": "Intel",
   "device_type": "Desktop",
   "display_name": "Dell XPS Desktop Intel",
-  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Dell XPS Desktop Intel (1 models) — https://ocboot.com",
+  "description": "OpenCore EFI configurations for Dell XPS Desktop Intel Hackintosh.",
   "topics": [
     "hackintosh",
     "opencore",
